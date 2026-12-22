@@ -118,6 +118,6 @@ app/
   - Sentence-level splitting for extremely large single answers
 
 ### License
-Internal MVP / Demo only.
+This project is licensed under MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
 
 
